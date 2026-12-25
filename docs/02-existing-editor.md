@@ -103,6 +103,7 @@ The script prints a final character count. Keep it available for checking your c
 - [Manual entry](03-manual-entry.md) using your controller or USB keyboard.
 - [Pi Bluetooth entry](04-pi-upload.md) using a full Raspberry Pi.
 - [Pico entry](07-pico-upload.md) using a wired microcontroller or compatible HTTP bridge.
+- [Android entry](10-android-keyboard.md) using a rooted phone as a USB keyboard.
 - [Plume USB entry](https://github.com/RealRobertBrownieJr/seedsow-artemis-plume-installer) using a modded Switch 1 as a USB keyboard. Follow that community guide to transfer its numbered text chunks, checking its IP, port, and destination settings against your setup.
 
 Each method ends with the uploader saved in your chosen slot. Then follow [Install and open Artemis](08-finish-installation.md).
