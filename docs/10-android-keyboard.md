@@ -47,7 +47,7 @@ su -c 'zcat /proc/config.gz | grep CONFIGFS_F_HID'
    adb push build/ONE_ENTRY_PER_LINE.txt /sdcard/Download/
    ```
 
-3. In Termux on the phone, update its packages and install Python. If it asks about a configuration file, press Enter to accept the default.
+3. In Termux on the phone, update its packages and install Python. If it asks about a configuration file, press N, then Enter to accept the default.
 
    ```sh
    pkg update && pkg upgrade -y
